@@ -1,0 +1,9 @@
+{
+  "name": "football-pwa-online",
+  "version": "1.0.0",
+  "description": "PWA for football half predictions - ready for Vercel deploy",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {}
+}

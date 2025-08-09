@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>توقعات المباريات - شوط أول / شوط تاني</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="manifest" href="/manifest.json">
+</head>
+<body dir="rtl">
+  <header>
+    <h1>توقعات المباراة — شوط 1 & شوط 2 (Online)</h1>
+    <p class="sub">ادخل الفرق وتاريخ المباراة — التوقع يتم على السيرفر</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label>مضيف:
+        <input id="homeInput" placeholder="مثال: AlAhly" />
+      </label>
+      <label>ضيف:
+        <input id="awayInput" placeholder="مثال: Zamalek" />
+      </label>
+      <label>تاريخ المباراة:
+        <input id="dateInput" type="date" />
+      </label>
+
+      <div class="row">
+        <button id="predictBtn">توقّع أونلاين</button>
+      </div>
+
+      <details>
+        <summary>تنبيه</summary>
+        <p>هذه النسخة تستخدم خدمة سيرفرلس بسيطة لمعالجة التوقعات، وتقدر تربطها بقاعدة بيانات أو API خارجي لاحقاً.</p>
+      </details>
+    </section>
+
+    <section id="output" class="output">
+      <h2>النتيجة المتوقعة</h2>
+      <div id="resultProb" class="card"></div>
+
+      <h2>الكروت والركنيات للشوطين</h2>
+      <div id="cardsCorners" class="card"></div>
+
+      <h2>معلومات إضافية</h2>
+      <div id="features" class="card"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>نسخة أونلاين مُعدة للنشر على Vercel — صنع لك يا شكو.</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
